@@ -30,8 +30,18 @@
 # Lights
 /vendor/bin/hw/android\.hardware\.lights-service\.cancunf                              u:object_r:hal_light_default_exec:s0
 
+# Product persist
+/dev/block/platform/bootdevice/by-name/prodpersist                                     u:object_r:persist_block_device:s0
+/dev/block/by-name/prodpersist                                                         u:object_r:persist_block_device:s0
+/mnt/product/persist(/.*)?                                                             u:object_r:vendor_product_persist_file:s0
+
 # Mobicore TEE
+/dev/block/platform/bootdevice/by-name/tzapp_[ab]                                       u:object_r:vendor_trustlet_block_device:s0
+/dev/block/by-name/tzapp_[ab]                                                           u:object_r:vendor_trustlet_block_device:s0
 /mnt/vendor/tzapp(/.*)?                                                                u:object_r:mnt_vendor_trustlet_file:s0
+
+# IMS BIP service socket
+/dev/socket/vendor\.bip_ap                                                             u:object_r:vendor_bip_ap_socket:s0
 
 # Motobox
 /vendor/bin/motobox                                                                    u:object_r:vendor_motobox_exec:s0

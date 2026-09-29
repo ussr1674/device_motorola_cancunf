@@ -4,3 +4,9 @@ set_prop(init, system_mot_radio_prop)
 set_prop(init, vendor_mot_prop)
 
 allow init sysfs_displayfeatures:file { setattr };
+
+# Stock product persist mount and the init-created IMS socket.
+allow init vendor_product_persist_file:dir mounton;
+# fs_mgr mounts the stock trustlet partition after its ext4 check.
+allow init vendor_trustlet_block_device:blk_file rw_file_perms;
+allow init vendor_bip_ap_socket:sock_file { create setattr unlink };

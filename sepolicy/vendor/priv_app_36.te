@@ -1,3 +1,5 @@
 # MotoCamera's Android 16+ privileged-app domain needs the same read access.
 get_prop(priv_app_36, audio_config_prop)
 get_prop(priv_app_36, vendor_mot_prop)
+# MotoCamera's McfService resolves its task cgroup.
+allow priv_app_36 cgroup:dir search;

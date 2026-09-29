@@ -1,0 +1,2 @@
+# Socket is created by init and inherited by the vendor BIP daemon.
+allow bip_ap vendor_bip_ap_socket:sock_file rw_file_perms;

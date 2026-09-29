@@ -124,7 +124,6 @@ ro.surface_flinger.vsync_sf_event_phase_offset_ns=-10933333
 ro.surface_flinger.uclamp.min=307
 ro.vendor.jpeg_decode_sw_opt=1
 ro.vendor.mtk_cuva_hdr_support=1
-vendor.debug.sf.display_dejitter=0
 vendor.media.heif.highThreshold=20
 
 # DRM
@@ -254,7 +253,6 @@ persist.vendor.mtk.vilte.enable=1
 persist.vendor.mtk.volte.enable=1
 persist.vendor.mtk_ct_volte_support=3
 persist.vendor.mtk_dynamic_ims_switch=1
-persist.vendor.mtk_rcs_single_reg_support=0
 persist.vendor.mtk_sim_switch_policy=2
 persist.vendor.radio.fd.counter=150
 persist.vendor.radio.fd.off.counter=50
@@ -322,7 +320,6 @@ ro.soc.manufacturer=Mediatek
 ro.soc.model=MT6855V/AZA
 
 # TEE
-ro.mtk_key_manager_support=1
 ro.vendor.mtk_tee_gp_support=1
 ro.vendor.mtk_trustonic_tee_support=1
 

@@ -13,16 +13,22 @@ dalvik.vm.dex2oat64.enabled=true
 
 # Display
 sys.brightness.disable_gamma_conversion=true
+# Owned by the system MTK policy, not vendor_init.
+vendor.debug.sf.display_dejitter=0
 
 # FUSE
 persist.sys.fuse.passthrough.enable=true
 
 # IMS
+persist.vendor.mtk_rcs_single_reg_support=0
 persist.dbg.volte_avail_ovr=1
 persist.dbg.vt_avail_ovr=1
 persist.dbg.wfc_avail_ovr=1
 
 # Low Memory Killer
+# Legacy stock key-manager configuration is system-owned.
+ro.mtk_key_manager_support=1
+
 ro.config.per_app_memcg=false
 
 # Media

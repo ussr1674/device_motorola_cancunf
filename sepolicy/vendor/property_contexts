@@ -7,6 +7,9 @@ vendor.hw.fingerprint.status     u:object_r:vendor_mot_prop:s0
 vendor.hw.fps.                   u:object_r:vendor_mot_prop:s0
 
 # Motorola
+ro.vendor.product.display        u:object_r:vendor_mot_prop:s0 exact string
+ro.vendor.boot_seq               u:object_r:vendor_mot_prop:s0 exact string
+persist.vendor.boot.bootseq.history u:object_r:vendor_mot_prop:s0 exact string
 persist.vendor.tl.               u:object_r:vendor_mot_prop:s0
 ro.vendor.esimid                 u:object_r:vendor_mot_prop:s0
 ro.vendor.hw.                    u:object_r:vendor_mot_prop:s0

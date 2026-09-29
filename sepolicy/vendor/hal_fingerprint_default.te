@@ -2,6 +2,8 @@ allow hal_fingerprint_default fingerprint_device:chr_file { open read write ioct
 allow hal_fingerprint_default hal_fingerprint_default:binder { call transfer };
 allow hal_fingerprint_default hal_fingerprint_default:netlink_socket { create bind write read };
 allow hal_fingerprint_default mnt_vendor_file:dir search;
+# Stock HAL enumerates the root directory; no access to rootfs files.
+allow hal_fingerprint_default rootfs:dir read;
 allow hal_fingerprint_default persist_data_file:dir search;
 allow hal_fingerprint_default property_socket:sock_file write;
 allow hal_fingerprint_default self:netlink_kobject_uevent_socket { create setopt bind read };
