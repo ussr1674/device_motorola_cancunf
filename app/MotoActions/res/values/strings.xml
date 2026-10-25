@@ -17,6 +17,9 @@
     <string name="turbo_mode_two">25W</string>
     <string name="turbo_mode_three">30W</string>
 
+    <string name="doze_settings_help_title">Ambient display gestures</string>
+    <string name="doze_settings_help_text">Use the enabled gestures to show ambient display while the screen is off. You can pick up the phone, wave your hand over the sensor, or take the phone out of your pocket.</string>
+
     <!-- Screen off Tap Gestures -->
     <string name="tap_gesture_settings_title">Tap gestures</string>
     <string name="tap_gesture_settings_summary">Perform a tap gesture on screen off for quick actions</string>
