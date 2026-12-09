@@ -48,6 +48,9 @@
         <fqname>@1.6::IRadio/slot1</fqname>
         <fqname>@1.6::IRadio/slot2</fqname>
     </hal>
+    <hal format="aidl" override="true">
+        <name>android.hardware.secure_element</name>
+    </hal>
     <hal format="hidl" override="true">
         <name>android.hardware.secure_element</name>
         <transport>hwbinder</transport>
@@ -103,8 +106,5 @@
         <fqname>@3.0::IMtkRadioEx/mtkSlot2</fqname>
         <fqname>@3.0::IMtkRadioEx/mtkSmartRatSwitch1</fqname>
         <fqname>@3.0::IMtkRadioEx/mtkSmartRatSwitch2</fqname>
-    </hal>
-    <hal format="aidl" override="true">
-        <name>android.hardware.secure_element</name>
     </hal>
 </manifest>
