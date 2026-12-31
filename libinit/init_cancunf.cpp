@@ -43,6 +43,7 @@ void set_ro_product_prop(const std::string& prop, const std::string& value) {
 
 void load_variant_props() {
     const std::string sku = GetProperty("ro.boot.hardware.sku", "");
+    const std::string first_api_level = GetProperty("ro.product.first_api_level", "");
 
     std::string model = "moto g54 5G";
     if (sku == "XT2431-1" || sku == "XT2431-3") {
@@ -56,6 +57,10 @@ void load_variant_props() {
     set_ro_product_prop("manufacturer", "motorola");
     set_ro_product_prop("model", model);
     set_ro_product_prop("name", "cancunf_g_sysq");
+
+    if (first_api_level == "34") {
+        property_override("ro.product.vendor.name", "cancunf_g_vext");
+    }
 }
 
 }  // namespace
