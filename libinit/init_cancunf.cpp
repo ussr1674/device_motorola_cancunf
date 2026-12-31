@@ -45,18 +45,24 @@ void load_variant_props() {
     const std::string sku = GetProperty("ro.boot.hardware.sku", "");
     const std::string first_api_level = GetProperty("ro.product.first_api_level", "");
 
-    std::string model = "moto g54 5G";
-    if (sku == "XT2431-1" || sku == "XT2431-3") {
-        model = "moto g64 5G";
+    std::string marketname = "moto g54 5G";
+    std::string model = sku.empty() ? "moto g54 5G" : sku;
+    std::string name = "cancunf_g_sysq";
+
+    if (sku == "XT2343-3") {
+        name = "cancunf_cn_sys";
+    } else if (sku == "XT2431-1" || sku == "XT2431-3") {
+        marketname = "moto g64 5G";
     } else if (sku == "XT2431-2") {
-        model = "moto g64y 5G";
+        marketname = "moto g64y 5G";
     }
 
     set_ro_product_prop("brand", "motorola");
     set_ro_product_prop("device", "cancunf");
     set_ro_product_prop("manufacturer", "motorola");
     set_ro_product_prop("model", model);
-    set_ro_product_prop("name", "cancunf_g_sysq");
+    set_ro_product_prop("name", name);
+    property_override("ro.product.marketname", marketname);
 
     if (first_api_level == "34") {
         property_override("ro.product.vendor.name", "cancunf_g_vext");
