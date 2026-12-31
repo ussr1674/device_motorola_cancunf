@@ -21,6 +21,10 @@ ro.fm.short_ana_sup=1
 # Moto
 ro.mot.build.customerid=global
 
+# Remote Key Provisioning
+remote_provisioning.enable_rkpd=true
+remote_provisioning.hostname=remoteprovisioning.googleapis.com
+
 # RIL
 persist.vendor.mtk_rcs_ua_support=0
 persist.vendor.mtk_uce_support=0
